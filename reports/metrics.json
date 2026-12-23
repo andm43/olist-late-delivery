@@ -1,0 +1,127 @@
+{
+  "windows": [
+    {
+      "test_start": "2017-10-01",
+      "test_end": "2018-01-01",
+      "n_train": 26414,
+      "n_test": 17279,
+      "late_rate_test": 0.1008,
+      "results": [
+        {
+          "model": "baseline_always_on_time",
+          "pr_auc": 0.0991,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_top_20pct": 0.1889
+        },
+        {
+          "model": "baseline_short_estimate",
+          "pr_auc": 0.0957,
+          "precision": 0.0795,
+          "recall": 0.1906,
+          "recall_at_top_20pct": 0.1504
+        },
+        {
+          "model": "logistic_regression",
+          "pr_auc": 0.1395,
+          "precision": 0.1343,
+          "recall": 0.4627,
+          "recall_at_top_20pct": 0.3065
+        },
+        {
+          "model": "gradient_boosting",
+          "pr_auc": 0.1548,
+          "precision": 0.1588,
+          "recall": 0.3605,
+          "recall_at_top_20pct": 0.3289
+        }
+      ]
+    },
+    {
+      "test_start": "2018-03-01",
+      "test_end": "2018-06-01",
+      "n_train": 57317,
+      "n_test": 20550,
+      "late_rate_test": 0.1174,
+      "results": [
+        {
+          "model": "baseline_always_on_time",
+          "pr_auc": 0.1193,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_top_20pct": 0.1964
+        },
+        {
+          "model": "baseline_short_estimate",
+          "pr_auc": 0.1146,
+          "precision": 0.1082,
+          "recall": 0.3241,
+          "recall_at_top_20pct": 0.1293
+        },
+        {
+          "model": "logistic_regression",
+          "pr_auc": 0.2433,
+          "precision": 0.1701,
+          "recall": 0.7973,
+          "recall_at_top_20pct": 0.4501
+        },
+        {
+          "model": "gradient_boosting",
+          "pr_auc": 0.3274,
+          "precision": 0.1995,
+          "recall": 0.7849,
+          "recall_at_top_20pct": 0.5085
+        }
+      ]
+    },
+    {
+      "test_start": "2018-06-01",
+      "test_end": "2018-09-01",
+      "n_train": 77867,
+      "n_test": 18603,
+      "late_rate_test": 0.0548,
+      "results": [
+        {
+          "model": "baseline_always_on_time",
+          "pr_auc": 0.052,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_top_20pct": 0.1816
+        },
+        {
+          "model": "baseline_short_estimate",
+          "pr_auc": 0.2542,
+          "precision": 0.0981,
+          "recall": 0.7949,
+          "recall_at_top_20pct": 0.6281
+        },
+        {
+          "model": "logistic_regression",
+          "pr_auc": 0.1138,
+          "precision": 0.1071,
+          "recall": 0.631,
+          "recall_at_top_20pct": 0.4053
+        },
+        {
+          "model": "gradient_boosting",
+          "pr_auc": 0.0958,
+          "precision": 0.1022,
+          "recall": 0.4357,
+          "recall_at_top_20pct": 0.3729
+        }
+      ]
+    }
+  ],
+  "top_features_latest": {
+    "est_slack": 0.0347,
+    "slack_seller": 0.0281,
+    "slack_recent": 0.0084,
+    "payment_type_main": 0.0043,
+    "est_days": 0.0038,
+    "main_category": 0.0033,
+    "seller_state": 0.0026,
+    "late_seller_60": 0.0025,
+    "late_state_30": 0.0011,
+    "n_sellers": 0.0009
+  }
+}

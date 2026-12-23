@@ -1,0 +1,9 @@
+.env
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+PANDUAN.md
+catatan_interview.md
+docs/
